@@ -10,5 +10,8 @@
   "dependencies": {
     "@catppuccin/vitepress": "^0.1.4",
     "vue": "^3.5.42"
+  },
+  "allowScripts": {
+    "fsevents@2.3.3": true
   }
 }
