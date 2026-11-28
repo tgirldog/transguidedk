@@ -5,7 +5,7 @@ export default defineConfig({
   locales: {
       root: {
         label: 'Danish',
-        lang: 'dk'
+        lang: 'da'
       },
       en: {
         label: 'English',
