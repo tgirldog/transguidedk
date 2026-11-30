@@ -22,7 +22,7 @@ export default defineConfig({
       dark: "catppuccin-mocha",
     },
   },
-  head: [['link', { rel: 'icon', href: '/favicon-32x32.png' }]],
+  head: [['link', { rel: 'icon', href: '/favicon-192x192.png' }]],
   title: "Trans Guide DK",
   cleanUrls: true,
   description: "En guide til at være trans i Danmark.",
