@@ -52,7 +52,7 @@ export default defineConfig({
           { text: 'DIY Kilder', link: '/diykilder' },
           { text: 'Homebrewing', link: '/homebrewing' },
           { text: 'Blodprøver', link: '/blodprøver' },
-          { text: 'Resoucer', link: '/resourcer' },
+          { text: 'Ressoucer', link: '/ressourcer' },
           { text: 'FAQ', link: '/faq' },
         ]
       },

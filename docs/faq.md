@@ -6,7 +6,7 @@ Generelt, ja. Der er altid risiko ved medicinsk behandling og hormonbehandling e
 
 **Er DIY-hormonbehandling ulovligt?**
 
-Feminiserende hormonbehandling er ikke ulovligt da du lovligt må besidde og bruge østradiol og antiandrogener. Maskuliniserende hormonbehandling er desværre lidt mere kompliceret. Testosteron og andre stoffer med androgen virkning vurderet som dopingmidler og er derfor ulovlige at besidde uden recept.
+Feminiserende hormonbehandling er ikke ulovligt da du lovligt må besidde og bruge østradiol og antiandrogener. Maskuliniserende hormonbehandling er desværre lidt mere kompliceret. Testosteron og andre stoffer med androgen virkning er vurderet som dopingmidler og er derfor ulovlige at besidde uden recept.
 
 **Blodprøver er dyre. Har jeg virkelig brug for dem?**
 

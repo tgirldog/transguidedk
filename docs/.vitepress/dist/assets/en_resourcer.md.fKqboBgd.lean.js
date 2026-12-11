@@ -1,1 +1,0 @@
-import{at as e,it as t,n,vt as r}from"./chunks/framework.B6nQ8gjX.js";var i=JSON.parse(`{"title":"Resources","description":"","frontmatter":{},"headers":[],"relativePath":"en/resourcer.md","filePath":"en/resourcer.md"}`),a={name:`en/resourcer.md`};function o(n,i,a,o,s,c){return r(),t(`div`,null,[...i[0]||=[e("",5)]])}var s=n(a,[[`render`,o]]);export{i as __pageData,s as default};

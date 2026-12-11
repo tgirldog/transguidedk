@@ -48,7 +48,7 @@ export default defineConfig({
           { text: 'DIY Sources', link: '/en/diykilder' },
           { text: 'Homebrewing', link: '/en/homebrewing' },
           { text: 'Blood tests', link: '/en/blodprøver' },
-          { text: 'Resources', link: '/en/resourcer' },
+          { text: 'Resources', link: '/en/ressourcer' },
           { text: 'FAQ', link: '/en/faq' },
         ]
       },
