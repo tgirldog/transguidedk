@@ -43,12 +43,13 @@ export default defineConfig({
         text: 'Guides',
         collapsed: false,
         items: [
-          { text: 'Treatment Options', link: '/en/behandlingsmuligheder' },
+          { text: 'Treatment options', link: '/en/behandlingsmuligheder' },
           { text: 'Forms of HRT', link: '/en/formerafhrt' },
-          { text: 'DIY Sources', link: '/en/diykilder' },
+          { text: 'DIY sources', link: '/en/diykilder' },
           { text: 'Homebrewing', link: '/en/homebrewing' },
           { text: 'Blood tests', link: '/en/blodprøver' },
           { text: 'Resources', link: '/en/ressourcer' },
+          { text: 'Legal gender and name change', link: '/en/juridisk_køn_og_navneskift' },
           { text: 'FAQ', link: '/en/faq' },
         ]
       },
